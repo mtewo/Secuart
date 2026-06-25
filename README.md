@@ -1,51 +1,39 @@
-# SecuArt — UI/UX Design Projekt
-
-**Semesterprojekt im Modul "Interaction Design"**  
-Hochschule RheinMain | Sommersemester 2025
-
----
-
-## 📌 Über das Projekt
-
-Im Rahmen des Moduls "Interaction Design" wurde in einem 
-Gruppenarbeiten ein vollständiger UI/UX-Prozess durchlaufen — 
-von der ersten Konzeptidee bis zum klickbaren Prototypen. 
-Ziel war es, nutzerzentriertes Design methodisch und 
-professionell umzusetzen.
+# SecuArt — UI/UX Design Project
+**Semester Project for the "Interaction Design" Module**  
+Hochschule RheinMain | Summer Semester 2025
 
 ---
 
-## 🎯 Umgesetzte Inhalte
-
-- Entwicklung von **Wireframes** (Low- und High-Fidelity)
-- Gestaltung eines **Corporate Designs** — Farben, Typografie, Styleboard
-- **Screendesign** für Desktop & Mobile im 12- bzw. 4-Spalten-Raster
-- Erstellung wiederverwendbarer **UI-Komponenten** in Figma
-- Umsetzung eines vollständigen **klickbaren Prototyps** mit 
-  interaktiver Navigation, Hover-States und FAQ-Elementen
+## About the Project
+As part of the "Interaction Design" module, a complete UI/UX process was carried out in a group project — from the initial concept idea to a fully clickable prototype. The goal was to implement user-centered design in a methodical and professional manner.
 
 ---
 
-## 🛠️ Tools & Methoden
+## What We Built
+- Development of **wireframes** (low- and high-fidelity)
+- Conception of a **corporate design** — colors, typography, style board
+- **Screen design** for desktop & mobile using 12- and 4-column grids
+- Design of reusable **UI components** in Figma
+- Implementation of a fully **clickable prototype** with interactive navigation, hover states, and FAQ elements
 
+---
+
+## Tools & Methods
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
 - User-Centered Design
 - Responsive Design (Desktop & Mobile)
-- Komponentenbasiertes UI-Design
+- Component-Based UI Design
 
 ---
 
-## 🔗 Figma Prototyp
+## Figma Prototype
+Desktop:  
+👉 [View Interactive Prototype](https://www.figma.com/design/Ix1BunlcHjjd3V5wS46igQ/Secuart?node-id=102-213&t=EQumRrwjfD5Ga9lj-1)
 
-Desktop:
-👉 [Zum interaktiven Prototyp] (https://www.figma.com/design/Ix1BunlcHjjd3V5wS46igQ/Secuart?node-id=102-213&t=EQumRrwjfD5Ga9lj-1)
-
-Mobile
-👉 [Zum interaktiven Prototyp] (https://www.figma.com/design/Ix1BunlcHjjd3V5wS46igQ/Secuart?node-id=329-1205&t=EQumRrwjfD5Ga9lj-1)
+Mobile:  
+👉 [View Interactive Prototype](https://www.figma.com/design/Ix1BunlcHjjd3V5wS46igQ/Secuart?node-id=329-1205&t=EQumRrwjfD5Ga9lj-1)
 
 ---
 
-## 📸 Screenshots
-
-Die Screenshots sind im Ordner `docs/screenshots` zu finden.
+## Screenshots
+Screenshots can be found in the `docs/screenshots` folder.
