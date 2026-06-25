@@ -37,3 +37,8 @@ Mobile:
 
 ## Screenshots
 Screenshots can be found in the `docs/screenshots` folder.
+
+---
+
+Semester Project built for the "Interaction Design" Module in the 2nd Semester of my Media Computer Science studies  
+
